@@ -30,3 +30,9 @@ Local log of work on this fork. Not part of upstream pull requests.
 - 12 tools; collaborators limited to tickets, members, groups and internal notes.
 - Account -> MCP access, Settings -> MCP pages; migration `0051_mcp.sql`; docs `docs/mcp.md`.
 - Upstream PR: https://github.com/Aswincloud/flaredesk/pull/12
+
+## 2026-12-13 - Deploy on tickets.os3.work with Cloudflare Email Sending (branch fab-features)
+
+- `wrangler.jsonc`: enabled the `send_email` binding `EMAIL`.
+- Deploy command: `DOMAIN=tickets.os3.work EMAIL_DRIVER=cloudflare EMAIL_FROM=tickets@os3.work npm run deploy:domain`.
+- `os3.work` is onboarded on Cloudflare Email Sending (SPF/DKIM on `cf-bounce.os3.work`).

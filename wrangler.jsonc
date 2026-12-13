@@ -31,9 +31,9 @@
     "INBOUND_DOMAIN": "example.com",
     // Your public URL, used for links in mail sent by cron / inbound mail.
     "PUBLIC_URL": ""
-  }
+  },
   // Optional: Workers AI triage.
   // "ai": { "binding": "AI" }
-  // Optional: Cloudflare email sending driver.
-  // "send_email": [{ "name": "EMAIL" }]
+  // Cloudflare email sending driver (EMAIL_DRIVER=cloudflare).
+  "send_email": [{ "name": "EMAIL" }]
 }
