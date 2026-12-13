@@ -36,3 +36,5 @@ Local log of work on this fork. Not part of upstream pull requests.
 - `wrangler.jsonc`: enabled the `send_email` binding `EMAIL`.
 - Deploy command: `DOMAIN=tickets.os3.work EMAIL_DRIVER=cloudflare EMAIL_FROM=tickets@os3.work npm run deploy:domain`.
 - `os3.work` is onboarded on Cloudflare Email Sending (SPF/DKIM on `cf-bounce.os3.work`).
+- Inbound mail: Email Routing enabled on the subdomain `tickets.os3.work` only (apex `os3.work` MX untouched), subaddressing on, literal rules `tickets@tickets.os3.work` and `os3@tickets.os3.work` -> Worker `flaredesk`.
+- Deploy command now also sets `INBOUND_DOMAIN=tickets.os3.work`.
